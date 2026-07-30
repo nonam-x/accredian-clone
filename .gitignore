@@ -13,6 +13,10 @@
 # testing
 /coverage
 
+# design.md
+# CLAUDE.md
+# AGENTs.md
+
 # next.js
 /.next/
 /out/
